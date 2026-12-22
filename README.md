@@ -20,7 +20,7 @@
 |:--:|---|---|
 | <img src="01-Nernst-Potential/01-Nernst-Potential.jpg" width="160"> | **[01 · Nernst potential](01-Nernst-Potential/)**<br>What is E_K at 5 mM outside, 140 mM inside? | **-89.1 mV**<br>matches textbook ≈ -90 mV |
 | <img src="02-Goldman-Equation/02-Goldman-Equation.jpg" width="160"> | **[02 · Goldman resting potential](02-Goldman-Equation/)**<br>What is RMP when K⁺, Na⁺ and Cl⁻ all leak? | **≈ -67 mV**<br>K⁺-only case reproduces 01 |
-| <img src="03-Spike-Train-Analyser.jpg" width="160"> | **[03 · Spike train analyser](03-Spike-Train-Analyser/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
+| <img src="03-Spike-Train-Analyser/03-Spike-Train-Analyser.jpg" width="160"> | **[03 · Spike train analyser](03-Spike-Train-Analyser/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
 
 ---
 
