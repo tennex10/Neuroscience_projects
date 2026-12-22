@@ -1,2 +1,53 @@
-# Neuroscience_projects
-Neuroscience projects
+<div align="center">
+
+# 🧠 Neuroscience Projects
+
+**One question. One number. One check against the real world.**
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Run%20in-Colab-F9AB00?logo=googlecolab&logoColor=white)
+![Status](https://img.shields.io/badge/Projects-3%20of%2010-2ea44f)
+
+*Computational neuroscience by an MBBS graduate moving into cognitive neuroscience.*
+
+</div>
+
+---
+
+## Projects
+
+| | Project | Result |
+|:--:|---|---|
+| <img src="01-nernst-potential/nernst_k.png" width="160"> | **[01 · Nernst potential](01-nernst-potential/)**<br>What is E_K at 5 mM outside, 140 mM inside? | **-89.1 mV**<br>matches textbook ≈ -90 mV |
+| <img src="02-goldman/goldman.png" width="160"> | **[02 · Goldman resting potential](02-goldman/)**<br>What is RMP when K⁺, Na⁺ and Cl⁻ all leak? | **≈ -67 mV**<br>K⁺-only case reproduces 01 |
+| <img src="03-spike-train/spike_train.png" width="160"> | **[03 · Spike train analyser](03-spike-train/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
+
+---
+
+## Roadmap
+
+- [x] 01 Nernst potential
+- [x] 02 Goldman resting potential
+- [x] 03 Spike train analyser
+- [ ] 04 Integrate-and-fire neuron
+- [ ] 05 Hodgkin-Huxley neuron
+- [ ] 06 to 10 Network and learning models
+- [ ] Original project: EEG complexity across sleep stages
+
+---
+
+## Method
+
+> **Ask** a question with a number as its answer → **Build** it in Python → **Check** it against a known value → **Change** one thing and explain why.
+
+Every project folder has its own README with the question, result, check, my own twist and limitations.
+
+**Tools:** Python · NumPy · Matplotlib · (MNE-Python for EEG, coming)
+
+---
+
+## About
+
+MBBS graduate with an interest in consciousness and cognition, combining clinical understanding with computational methods.
+
+📧 tushamertanuj@gmail.com · 🔗 [LinkedIn](https://linkedin.com/in/tanuj-tushamer)
