@@ -8,7 +8,7 @@
 ![Google Colab](https://img.shields.io/badge/Run%20in-Colab-F9AB00?logo=googlecolab&logoColor=white)
 ![Status](https://img.shields.io/badge/Projects-3%20of%2010-2ea44f)
 
-*Computational neuroscience by an MBBS graduate moving into cognitive neuroscience.*
+*An MBBS graduate stepping into the Neurosciences.*
 
 </div>
 
