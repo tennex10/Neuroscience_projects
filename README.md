@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Run%20in-Colab-F9AB00?logo=googlecolab&logoColor=white)
-![Status](https://img.shields.io/badge/Projects-3%20of%2010-2ea44f)
+![Status](https://img.shields.io/badge/Projects-5%20of%2010-2ea44f)
 
 *An MBBS graduate stepping into the Neurosciences.*
 
@@ -30,8 +30,8 @@
 - [x] 01 Nernst potential
 - [x] 02 Goldman resting potential
 - [x] 03 Spike train analyser
-- [ ] 04 Integrate-and-fire neuron
-- [ ] 05 Hodgkin-Huxley neuron
+- [x] 04 Integrate-and-fire neuron
+- [x] 05 Hodgkin-Huxley neuron
 - [ ] 06 to 10 Network and learning models
 - [ ] Original project: EEG complexity across sleep stages
 
