@@ -56,7 +56,7 @@ Pushing further:
 - At E_K = -68 mV, rest is -60.8 mV, firing starts at 0.3 µA/cm², and later spikes peak at only 21.9 mV.
 - At E_K = -65 mV, the neuron fires spontaneously with no injected current, and later spikes peak at only 15.8 mV.
 
-This reproduces, in a simple model, why mild hyperkalemia first raises excitability and why severe hyperkalemia leads to failing action potentials and conduction block.
+This is consistent with the clinical picture, where mild hyperkalemia first raises excitability and severe hyperkalemia weakens action potentials. A single-compartment squid-axon model cannot show conduction block itself, only smaller spikes.
 
 ## Observations
 
