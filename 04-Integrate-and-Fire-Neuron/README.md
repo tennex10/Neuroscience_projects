@@ -26,7 +26,7 @@ The smallest current that can ever make the neuron fire (the rheobase) follows f
 | 2.0 nA | 0 spikes, settles at -50.0 mV | 0 spikes, settles at -50.0 mV |
 | 2.5 nA | 15 spikes, **31.1 Hz** (theory 31.1 Hz) | 7 spikes, **15.6 Hz** (theory 15.5 Hz) |
 
-![Integrate-and-fire, tau = 20 ms](integrate_and_fire_tau20.png)
+![Integrate-and-fire, tau = 20 ms](04-Integrate-and-Fire-Neuron/04-Integrate-and-Fire-Neuron.jpg)
 
 ![Integrate-and-fire, tau = 40 ms](integrate_and_fire_tau40.png)
 
