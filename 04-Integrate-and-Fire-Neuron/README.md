@@ -28,7 +28,7 @@ The smallest current that can ever make the neuron fire (the rheobase) follows f
 
 ![Integrate-and-fire, tau = 20 ms](04-Integrate-and-Fire-Neuron.jpg)
 
-![Integrate-and-fire, tau = 40 ms](integrate_and_fire_tau40.png)
+![Integrate-and-fire, tau = 40 ms](04-Integrate-and-Fire-Neuron-tau=40.jpg)
 
 ## Check
 
