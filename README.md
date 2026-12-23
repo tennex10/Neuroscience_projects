@@ -21,7 +21,7 @@
 | <img src="01-Nernst-Potential/01-Nernst-Potential.jpg" width="160"> | **[01 · Nernst potential](01-Nernst-Potential/)**<br>What is E_K at 5 mM outside, 140 mM inside? | **-89.1 mV**<br>matches textbook ≈ -90 mV |
 | <img src="02-Goldman-Equation/02-Goldman-Equation.jpg" width="160"> | **[02 · Goldman resting potential](02-Goldman-Equation/)**<br>What is RMP when K⁺, Na⁺ and Cl⁻ all are accounted for? | **≈ -67 mV**<br>RMP stablizes under the influence of all 3 |
 | <img src="03-Spike-Train-Analyser/03-Spike-Train-Analyser.jpg" width="160"> | **[03 · Spike train analyser](03-Spike-Train-Analyser/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
-| <img src="04-Integrate-and-Fire-Neuron/04-Integrate-and-Fire-Neuron.jpg" width="160"> | **[04 · Integrate and Fire Neuron](04-Integrate-and-Fire-Neuron/)**<br>How fast does a leaky neuron fire, and does the simulation match theory? | **CV 1.01, Fano 0.99**<br>matches the exact formula |
+| <img src="04-Integrate-and-Fire-Neuron/04-Integrate-and-Fire-Neuron.jpg" width="160"> | **[04 · Integrate and Fire Neuron](04-Integrate-and-Fire-Neuron/)**<br>How fast does a leaky neuron fire, and does the simulation match theory? | **31.1 Hz at 2.5 nA**<br>matches the exact formula |
 | <img src="05-Hodgkin-Huxley-Neuron/05-Hodgkin-Huxley-Neuron.jpg" width="160"> | **[05 · Hodgkin Huxley Neuron](05-Hodgkin-Huxley-Neuron/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
 ---
 
