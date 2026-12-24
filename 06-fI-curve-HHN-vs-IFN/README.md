@@ -30,7 +30,7 @@ Because the two models use different current units, each curve is plotted agains
 - The integrate-and-fire neuron starts at **2.0 nA**, with the rate climbing from 0 Hz.
 - The integrate-and-fire neuron overtakes Hodgkin-Huxley at about **2.1× onset**.
 
-![f-I curves of the integrate-and-fire and Hodgkin-Huxley neurons](06-fI-curve-HHN-vs-IFN)
+![f-I curves of the integrate-and-fire and Hodgkin-Huxley neurons](06-fI-curve-HHN-vs-IFN.jpg)
 
 ## Check
 
