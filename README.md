@@ -23,7 +23,7 @@
 | <img src="03-Spike-Train-Analyser/03-Spike-Train-Analyser.jpg" width="160"> | **[03 · Spike train analyser](03-Spike-Train-Analyser/)**<br>How random is a 20 Hz neuron? | **CV 1.01, Fano 0.99**<br>matches Poisson theory |
 | <img src="04-Integrate-and-Fire-Neuron/04-Integrate-and-Fire-Neuron.jpg" width="160"> | **[04 · Integrate and Fire Neuron](04-Integrate-and-Fire-Neuron/)**<br>How fast does a leaky neuron fire, and does the simulation match theory? | **31.1 Hz at 2.5 nA**<br>matches the exact formula |
 | <img src="05-Hodgkin-Huxley-Neuron/05-Hodgkin-Huxley-Neuron.jpg" width="160"> | **[05 · Hodgkin-Huxley neuron](05-Hodgkin-Huxley-Neuron/)**<br>How does a neuron fire when built from ion channels? | **Onset 6.2 µA/cm², 70 Hz at 10**<br>spike peaks near +40 mV |
-| <img src="06-fI-curve-HHN-vs-IFN/06-fI-curve-HHN-vs-IFN.jpg" width="160"> | **[06 · fI-curve, HHH vs IFN](06-fI-curve, HHH vs IFN/)**<br>How do two model neurons turn input into firing rate? | **LIF starts at 0 Hz, HH jumps in at 53 Hz**<br>curves cross at about 2.1× onset |
+| <img src="06-fI-curve-HHN-vs-IFN/06-fI-curve-HHN-vs-IFN.jpg" width="160"> | **[06 · fI-curve, HHH vs IFN](06-fI-curve-HHN-vs-IFN/)**<br>How do two model neurons turn input into firing rate? | **LIF starts at 0 Hz, HH jumps in at 53 Hz**<br>curves cross at about 2.1× onset |
 ---
 
 ## Roadmap
